@@ -1,0 +1,45 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student-Athlete Study Coach</title>
+  <link rel="stylesheet" href="ai-chat.css">
+</head>
+<body>
+  <div class="container">
+    <div class="chat-container">
+      <h1>Student-Athlete Study Coach</h1>
+
+      <div class="prompt-section">
+        <h3>Try asking:</h3>
+        <p class="prompt-template" id="prompt-template">Help me balance my homework and soccer practice this week.</p>
+      </div>
+
+      <div id="chat-display" class="chat-display">
+        <div class="message ai-message" id="welcome-message">
+          Hi! I'm your Student-Athlete Study Coach. I can help you organize homework, plan study time, and balance school with sports. What do you need help with?
+        </div>
+      </div>
+
+      <div class="input-section">
+        <textarea
+          id="user-input"
+          class="user-input"
+          rows="3"
+          placeholder="Ask for help with school, sports, or your schedule..."
+        ></textarea>
+        <button id="send-button" class="send-button">Send</button>
+      </div>
+
+      <div id="loading" class="loading" style="display: none;">
+        <div class="spinner"></div>
+        <p id="loading-text">Your study coach is thinking...</p>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="ai-chat.js"></script>
+</body>
+</html>
